@@ -1,0 +1,26 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Default deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Allow users to access their own data and saved editions
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+      
+      match /editions/{editionId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /opinions/{opinionId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /followed_topics/{topicId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+  }
+}

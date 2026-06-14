@@ -1,0 +1,6 @@
+{
+  "name": "Flux News",
+  "description": "A customized newspaper reading platform where users curate news by topics, interests, and origins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

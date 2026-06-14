@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ea580c" />
+      <stop offset="100%" stop-color="#fb923c" />
+    </linearGradient>
+    <filter id="glow">
+      <feDropShadow dx="0" dy="0" stdDeviation="3.5" flood-color="#f97316" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="32" height="32" rx="8" fill="url(#grad)" />
+  <rect x="2" y="2" width="28" height="28" rx="6" fill="#050505" />
+  <circle cx="16" cy="16" r="4" fill="#f97316" filter="url(#glow)" />
+</svg>
